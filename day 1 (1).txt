@@ -1,0 +1,135 @@
+==07/12/2026==
+**SWAPPING OF TWO NUMBER WITHOUT USING THIRD VARIABLE**
+#include <stdio.h>
+
+int main() {
+    int a=10;
+    int b=20;
+    a=a+b;
+    b=a-b;
+    a=a-b;
+    printf("swapping:%d %d ",a,b);
+    return  0;
+}
+------------------------------------------------------------------------
+**SWAPPUING OF THREE NUMBER WITHOUT USING THIRD VARIABLE**
+class Main {
+    public static void main(String[] args) {
+        int a=10,b=20,c=30;
+        a=a+b+c;
+        b=a-(b+c); 
+        c=a-(b+c);
+        a=a-(c+b);
+        System.out.println("after swapping:"+a +b +c);
+    }
+}
+----------------------------------------------------------------------------
+**INCREMENT & DECREMENT**
+class Main {
+    public static void main(String[] args) {
+        int a=5;
+        int b;
+        System.out.println("a is:"+a);
+        b=a++;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+        b=++a;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+        b=a--;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+       
+    }
+}
+---------------------------------------------------------------------------------------
+** OPERATIONS**
+class Main
+    {
+        public static void main(String[] args){
+            int a=60;
+            int b=13;
+            int c;
+            c=a&b;
+            System.out.println("ans is:"+c);
+            c=a|b;
+            System.out.println("ans is:"+c);
+            c=~a;
+            System.out.println("ans is:"+c);
+            c=~b;
+            System.out.println("ans is:"+c);
+        }
+    }
+-------------------------------------------------------------------------------------------
+
+** BOOLEAN**
+class Solution{
+    public boolean isPowerOfTwo(int n){
+        System.out.println("ans is:"+(n&(n-1)));
+        return n>0&&(n&(n-1))==0;
+    }
+}
+-----------------------------------------------------------------------------------------------------
+**TEMPERATURE**
+class Solution{
+    public double[] convertTemperature(double celsius){
+        double Kelvin=celsius+273.15;
+        double Fehrenheit=celsius*1.80+32.00;
+        return new double[] {Kelvin,Fehrenheit};
+    }
+}
+---------------------------------------------------------------------------------------------------
+**ADD ODD SUM AND EVE SUM**
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
+
+int main() {
+    int N;
+    int sum=0,sum1=0;
+    scanf("%d",&N);
+    int i,num;
+   for(i=0;i<N;i++)
+    {
+        scanf("%d",&num);
+        if(num%2==0)
+        {
+            sum=sum+num;
+           
+        }
+        else
+        {
+                sum1=sum1+num;
+            
+        }
+        
+        
+
+    }
+    printf("Even Sum: %d\n",sum);
+    printf("Odd Sum: %d\n",sum1);
+    return 0;
+}
+---------------------------------------------------------------------------------------------------
+** POWER OF TWO 231**
+class Solution {
+    public boolean isPowerOfTwo(int n) {
+        System.out.println("ANS IS:"+(n&(n-1)));
+        return n>0 &&(n&(n-1))==0;
+        
+    }
+}
+-------------------------------------------------------------------------------
+** ADD TWO NUMBER***
+class Solution {
+    public int sum(int num1, int num2) {
+        return num1+num2;
+        
+    }
+}
+-----------------------------------------------------------------------------------
+
+
+
+  
